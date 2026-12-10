@@ -1,0 +1,11 @@
+c:\users\kosty\documents\visual studio 2010\Projects\oniongen\oniongen\bin\Debug\oniongen.exe
+c:\users\kosty\documents\visual studio 2010\Projects\oniongen\oniongen\bin\Debug\oniongen.pdb
+c:\users\kosty\documents\visual studio 2010\Projects\oniongen\oniongen\obj\x86\Debug\ResolveAssemblyReference.cache
+c:\users\kosty\documents\visual studio 2010\Projects\oniongen\oniongen\obj\x86\Debug\oniongen.Form1.resources
+c:\users\kosty\documents\visual studio 2010\Projects\oniongen\oniongen\obj\x86\Debug\oniongen.Properties.Resources.resources
+c:\users\kosty\documents\visual studio 2010\Projects\oniongen\oniongen\obj\x86\Debug\GenerateResource.read.1.tlog
+c:\users\kosty\documents\visual studio 2010\Projects\oniongen\oniongen\obj\x86\Debug\GenerateResource.write.1.tlog
+c:\users\kosty\documents\visual studio 2010\Projects\oniongen\oniongen\obj\x86\Debug\oniongen.exe
+c:\users\kosty\documents\visual studio 2010\Projects\oniongen\oniongen\obj\x86\Debug\oniongen.pdb
+C:\Users\kosty\Documents\Visual Studio 2010\Projects\oniongen\oniongen\obj\x86\Debug\oniongen.About.resources
+C:\Users\kosty\Documents\Visual Studio 2010\Projects\oniongen\oniongen\obj\x86\Debug\oniongen.settings.resources
