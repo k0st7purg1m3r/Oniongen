@@ -292,9 +292,21 @@ namespace oniongen
             {
                 chk.ForeColor = text;
                 chk.BackColor = Color.Transparent;
-                chk.FlatStyle = (theme == ThemeType.Classic || theme == ThemeType.Win32Classic) ? FlatStyle.Standard : FlatStyle.Flat;
+                chk.UseVisualStyleBackColor = false;
+                chk.FlatStyle = FlatStyle.Standard;
                 if (theme == ThemeType.Win32Classic)
                     chk.Font = new Font("MS Sans Serif", 8.25F, FontStyle.Regular);
+            }
+
+            RadioButton rb = control as RadioButton;
+            if (rb != null)
+            {
+                rb.ForeColor = text;
+                rb.BackColor = Color.Transparent;
+                rb.UseVisualStyleBackColor = false;
+                rb.FlatStyle = FlatStyle.Standard;
+                if (theme == ThemeType.Win32Classic)
+                    rb.Font = new Font("MS Sans Serif", 8.25F, FontStyle.Regular);
             }
 
             ComboBox cmb = control as ComboBox;

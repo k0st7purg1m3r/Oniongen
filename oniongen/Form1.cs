@@ -29,22 +29,43 @@ namespace oniongen
             {
                 int count = int.Parse(howmany.Text);
                 if (count <= 0 || count > 10000)
-                {
-                }
+                    return;
 
                 domainslistbox.Items.Clear();
                 bool useRandom = unname.Checked;
                 string customName = namedomain.Text.ToLower().Trim();
+                bool i2pMode = checkBox1.Checked;
 
                 for (int i = 0; i < count; i++)
                 {
-                    string address = useRandom ? GenerateRandomString(55) + "d" : GenerateNamedAddress(customName);
-                    domainslistbox.Items.Add(address + ".onion");
+                    string address;
+                    if (i2pMode)
+                    {
+                        address = useRandom
+                            ? GenerateRandomString(52) + ".b32.i2p"
+                            : GenerateNamedI2PAddress(customName) + ".b32.i2p";
+                    }
+                    else
+                    {
+                        address = useRandom
+                            ? GenerateRandomString(55) + "d.onion"
+                            : GenerateNamedAddress(customName) + ".onion";
+                    }
+                    domainslistbox.Items.Add(address);
                 }
             }
-            catch (Exception ex)
-            {
-            }
+            catch { }
+        }
+
+        private string GenerateNamedI2PAddress(string name)
+        {
+            string cleanName = new string(name.Where(c => Base32Chars.Contains(c)).ToArray());
+            if (string.IsNullOrEmpty(cleanName))
+                cleanName = "test";
+            if (cleanName.Length > 52)
+                cleanName = cleanName.Substring(0, 52);
+            int remaining = 52 - cleanName.Length;
+            return cleanName + GenerateRandomString(remaining);
         }
 
         private string GenerateRandomString(int length)
